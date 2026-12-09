@@ -117,6 +117,54 @@ const faqs = [
   },
 ];
 
+
+const directoryItems = [
+  { id: 'upsc-civil', type: 'jobs', organization: 'UPSC', title: 'Civil Services, NDA & national examinations', description: 'Understand the application flow, eligibility notes and document checklist for national-level examinations.', location: 'All India', tag: 'Recruitment guide', department: 'UPSC' },
+  { id: 'rbi-careers', type: 'jobs', organization: 'RBI', title: 'Banking and Grade A career pathways', description: 'Explore recruitment information and prepare the documents commonly requested during applications.', location: 'All India', tag: 'Career information', department: 'RBI' },
+  { id: 'bhel-jobs', type: 'jobs', organization: 'BHEL', title: 'Engineering and technical opportunities', description: 'A starting point for technical recruitment information, application steps and supporting documents.', location: 'All India', tag: 'Technical roles', department: 'BHEL' },
+  { id: 'rrb-jobs', type: 'jobs', organization: 'RRB', title: 'Railway recruitment and exam notices', description: 'Find guidance for railway recruitment applications, registration details and exam-related tasks.', location: 'All India', tag: 'Railway careers', department: 'RRB' },
+  { id: 'state-psc', type: 'jobs', organization: 'STATE PSC', title: 'State public service examinations', description: 'Get help understanding state-level application requirements and preparing the required documents.', location: 'State-wise', tag: 'State recruitment', department: 'State PSC' },
+  { id: 'assam-rifles', type: 'jobs', organization: 'ASSAM RIFLES', title: 'Assam Rifles recruitment information', description: 'Explore recruitment pathways and prepare the documents commonly requested during defence applications.', location: 'Assam / All India', tag: 'Defence careers', department: 'Assam Rifles' },
+  { id: 'aiims-guwahati', type: 'jobs', organization: 'AIIMS GUWAHATI', title: 'Institute recruitment and career information', description: 'A starting point for institute recruitment information, role requirements and application preparation.', location: 'Guwahati, Assam', tag: 'Institute careers', department: 'AIIMS Guwahati' },
+  { id: 'bank-of-baroda', type: 'jobs', organization: 'BANK OF BARODA', title: 'Banking recruitment information', description: 'Explore banking career information and organise the documents needed for recruitment applications.', location: 'All India', tag: 'Banking careers', department: 'Bank of Baroda' },
+  { id: 'btc-tet', type: 'jobs', organization: 'BTC', title: 'Bodoland Territorial Council TET information', description: 'Find a starting point for teacher eligibility and regional recruitment application preparation.', location: 'Bodoland Territorial Region', tag: 'Teacher eligibility', department: 'BTC' },
+
+  { id: 'jee-main', type: 'college', organization: 'NTA', title: 'JEE Main application support', description: 'Get help with candidate details, document preparation and the examination application process.', location: 'All India', tag: 'Entrance exam', department: 'NTA' },
+  { id: 'cuet-admission', type: 'college', organization: 'NTA', title: 'CUET UG and PG admissions', description: 'Understand registration steps, programme selection and the documents needed for applications.', location: 'All India', tag: 'University entrance', department: 'NTA' },
+  { id: 'cmat-admission', type: 'college', organization: 'NTA', title: 'CMAT management admissions', description: 'Prepare for management entrance registration with a clear document and information checklist.', location: 'All India', tag: 'Management entrance', department: 'NTA' },
+  { id: 'ugc-scholarship', type: 'college', organization: 'UGC', title: 'Scholarships and fellowship information', description: 'Find guidance on scholarship forms, supporting records and application preparation.', location: 'All India', tag: 'Scholarships', department: 'UGC' },
+  { id: 'asseb-hslc', type: 'college', organization: 'ASSEB', title: 'HSLC and board examination forms', description: 'Get assistance with examination registrations, corrections and document uploads for the state board process.', location: 'Assam', tag: 'Board examinations', department: 'ASSEB' },
+  { id: 'university-forms', type: 'college', organization: 'ASSAM UNIVERSITY', title: 'UG and PG admission applications', description: 'Explore admission form assistance for universities, colleges and higher-education programmes.', location: 'Assam', tag: 'Admissions', department: 'Assam University' },
+  { id: 'assam-agri-university', type: 'college', organization: 'ASSAM AGRICULTURAL UNIVERSITY', title: 'Agricultural university admissions', description: 'Find guidance for programme applications, candidate details and supporting documents.', location: 'Assam', tag: 'Higher education', department: 'Assam Agricultural University' },
+  { id: 'ishan-uday', type: 'college', organization: 'UGC', title: 'Ishan Uday scholarship information', description: 'Explore scholarship information and prepare the documents required by the official application process.', location: 'North Eastern Region', tag: 'Scholarship', department: 'UGC' },
+  { id: 'nijut-moina', type: 'college', organization: 'GOVT. OF ASSAM', title: 'Nijut Moina student scheme information', description: 'A guide-style starting point for understanding scheme requirements and application documents.', location: 'Assam', tag: 'Student scheme', department: 'Assam Government' },
+  { id: 'nijut-babua', type: 'college', organization: 'GOVT. OF ASSAM', title: 'Nijut Babua scheme information', description: 'Explore scheme-related information and the documents that may be required by the official process.', location: 'Assam', tag: 'Student scheme', department: 'Assam Government' },
+
+  { id: 'fssai', type: 'services', organization: 'FSSAI', title: 'Food business registration and licensing', description: 'Get help understanding the application steps and preparing business information and documents.', location: 'Service availability varies', tag: 'Business service', department: 'FSSAI' },
+  { id: 'udyam', type: 'services', organization: 'MSME', title: 'Udyam registration assistance', description: 'Prepare the information needed for an MSME registration process and review details before submission.', location: 'Online service', tag: 'Business service', department: 'MSME' },
+  { id: 'voter-id', type: 'services', organization: 'ELECTION COMMISSION', title: 'Voter ID application and correction', description: 'Find assistance for voter registration, details correction and related document preparation.', location: 'Location and eligibility vary', tag: 'Citizen service', department: 'Election Commission' },
+  { id: 'police-verification', type: 'services', organization: 'ASSAM POLICE', title: 'Police verification support', description: 'Get help understanding the online request flow and the documents required by the relevant authority.', location: 'Assam', tag: 'Public service', department: 'Assam Police' },
+  { id: 'ayushman-bharat', type: 'services', organization: 'AYUSHMAN BHARAT', title: 'Health scheme information and assistance', description: 'Find help understanding relevant scheme information and the official eligibility and document requirements.', location: 'Availability varies', tag: 'Health scheme', department: 'Ayushman Bharat' },
+  { id: 'car-insurance', type: 'services', organization: 'VEHICLE SERVICES', title: 'Car insurance and policy renewal assistance', description: 'Get help reviewing policy details and navigating insurer or official service channels.', location: 'Provider-dependent', tag: 'Insurance support', department: 'Vehicle Services' },
+  { id: 'bike-insurance', type: 'services', organization: 'VEHICLE SERVICES', title: 'Bike and scooter insurance support', description: 'Find assistance for policy renewal information and document preparation through a service provider.', location: 'Provider-dependent', tag: 'Insurance support', department: 'Vehicle Services' },
+  { id: 'parivahan', type: 'services', organization: 'PARIVAHAN', title: 'Driving licence and vehicle services', description: 'Find assistance for selected transport-related online services and document preparation.', location: 'Service availability varies', tag: 'Transport service', department: 'Parivahan' },
+  { id: 'digital-desk', type: 'services', organization: 'LOCAL DIGITAL DESK', title: 'Print, scan and document upload', description: 'Connect with a local cyber cafe for practical help with scanning, printing and uploading files.', location: 'Local service', tag: 'Everyday assistance', department: 'Local Digital Desk' },
+
+  { id: 'resume-builder', type: 'tools', organization: 'FILEIT TOOLS', title: 'Resume builder', description: 'Create a clean, professional resume with structured sections for education, experience and skills.', location: 'Digital tool concept', tag: 'Career tool', department: 'FileIt' },
+  { id: 'document-locker', type: 'tools', organization: 'FILEIT TOOLS', title: 'Document locker', description: 'A planned personal space to organise important digital documents and keep them easy to find.', location: 'Digital tool concept', tag: 'Document tool', department: 'FileIt' },
+  { id: 'image-scanner', type: 'tools', organization: 'FILEIT TOOLS', title: 'Image scanner', description: 'A planned scan-and-crop workflow to help prepare clearer document images for online forms.', location: 'Digital tool concept', tag: 'Document tool', department: 'FileIt' },
+  { id: 'pdf-tools', type: 'tools', organization: 'FILEIT TOOLS', title: 'PDF preparation tools', description: 'A planned toolkit for common file-preparation tasks such as organising and resizing documents.', location: 'Digital tool concept', tag: 'Productivity tool', department: 'FileIt' },
+];
+
+const directoryCategories = [
+  { id: 'jobs', icon: BriefcaseBusiness, title: 'Government jobs', detail: 'Recruitment and career applications', count: '01' },
+  { id: 'college', icon: GraduationCap, title: 'College & exams', detail: 'Admissions, entrance tests and scholarships', count: '02' },
+  { id: 'services', icon: Landmark, title: 'Official work', detail: 'Documents and citizen services', count: '03' },
+  { id: 'tools', icon: ScanLine, title: 'Career & document tools', detail: 'Resume, scan and document utilities', count: '04' },
+];
+
+const departments = ['AIIMS Guwahati', 'Assam Agricultural University', 'Assam Rifles', 'Assam University', 'ASSEB', 'Ayushman Bharat', 'Bank of Baroda', 'BTC', 'UPSC', 'RBI', 'BHEL', 'RRB', 'NTA', 'UGC', 'FSSAI', 'MSME', 'Parivahan', 'Vehicle Services', 'Assam Police'];
+
 function makeSpherePoints(count = 420, radius = 1.16) {
   const values = new Float32Array(count * 3);
   const goldenAngle = Math.PI * (3 - Math.sqrt(5));
@@ -284,7 +332,7 @@ function Preloader({ leaving, onSkip }) {
   return (
     <div className={`preloader ${leaving ? 'preloader-leaving' : ''}`} role="status" aria-label="Loading FileIt">
       <div className="preloader-vignette" />
-      <img className="preloader-globe" src="/fileit-network-globe.webp" alt="" />
+      <img className="preloader-globe" src="/fileit-network-globe.webp" alt="" fetchPriority="high" decoding="async" />
       <div className="preloader-content">
         <div className="preloader-brand">
           <span className="preloader-symbol"><FileCheck2 size={34} strokeWidth={2.4} /></span>
@@ -316,9 +364,9 @@ function Header() {
         <span className="fileit-brand-name">File<span>It</span></span>
       </a>
       <nav className={open ? 'nav-links nav-open' : 'nav-links'} aria-label="Main navigation">
-        <a href="#discover" onClick={close}>Explore services</a>
+        <a href="#directory" onClick={close}>Explore directory</a>
+        <a href="#app-preview" onClick={close}>App preview</a>
         <a href="#how-it-works" onClick={close}>How it works</a>
-        <a href="#why-fileit" onClick={close}>Why FileIt</a>
         <a href="#partners" onClick={close}>For cyber cafes</a>
       </nav>
       <div className="header-actions">
@@ -399,6 +447,170 @@ function TrustMarquee() {
     <section className="marquee-section" id="manifesto" aria-label="FileIt principles">
       <div className="marquee-track">
         {[...items, ...items].map((item, index) => <span key={`${item}-${index}`}><i />{item}</span>)}
+      </div>
+    </section>
+  );
+}
+
+
+function FileItAppPreview() {
+  const [activeScreen, setActiveScreen] = useState(0);
+  const screens = [
+    { label: 'Job Desk', eyebrow: 'APPLICATION OVERVIEW', title: 'Civil Services application', status: 'DRAFT CHECKLIST', rows: [['Application type', 'Recruitment form'], ['Documents', '4 items to review'], ['Candidate details', 'Ready to check']], note: 'Review the official notification before submitting.' },
+    { label: 'Documents', eyebrow: 'MY DOCUMENTS', title: 'Your document locker', status: 'ORGANISED VIEW', rows: [['Identity proof', 'Added to preview'], ['Education records', '2 files listed'], ['Photograph', 'Review image quality']], note: 'A planned document workspace. Secure storage needs backend integration.' },
+    { label: 'Resume', eyebrow: 'CAREER TOOLKIT', title: 'Build your resume', status: 'PROFILE PREVIEW', rows: [['Education', 'Add qualifications'], ['Experience', 'Add your work'], ['Skills', 'Highlight strengths']], note: 'A concept preview of the FileIt resume experience.' },
+    { label: 'Profile', eyebrow: 'YOUR FILEIT PROFILE', title: 'One place to start', status: 'PROFILE SETUP', rows: [['Personal details', 'Review information'], ['Preferred location', 'Add your area'], ['Saved services', 'Explore directory']], note: 'Keep your details accurate and share only what a service needs.' },
+  ];
+  const screen = screens[activeScreen];
+  return (
+    <section className="app-preview-section" id="app-preview">
+      <div className="app-preview-gridline" />
+      <div className="app-preview-inner">
+        <div className="app-preview-copy" data-reveal>
+          <span className="app-preview-kicker"><i /> THE FILEIT EXPERIENCE / 01</span>
+          <h2>Your digital desk.<br /><em>One clearer view.</em></h2>
+          <p>Explore a product concept designed to make job applications, document preparation and everyday online tasks easier to organise.</p>
+          <div className="app-screen-tabs" role="tablist" aria-label="FileIt app preview screens">
+            {screens.map((item, index) => (
+              <button key={item.label} className={activeScreen === index ? 'app-screen-tab active' : 'app-screen-tab'} onClick={() => setActiveScreen(index)} role="tab" aria-selected={activeScreen === index}>
+                <span>0{index + 1}</span>{item.label}<ArrowUpRight size={13} />
+              </button>
+            ))}
+          </div>
+          <div className="app-preview-note"><ShieldCheck size={16} /><span>Interactive UI concept — product tools and personal accounts require live app services.</span></div>
+          <a className="app-preview-link" href="#directory">Explore what you can do <ArrowRight size={15} /></a>
+        </div>
+
+        <div className="app-device-stage" data-app-device>
+          <div className="app-device-orbit orbit-first" /><div className="app-device-orbit orbit-second" />
+          <span className="app-device-spark spark-one" /><span className="app-device-spark spark-two" /><span className="app-device-spark spark-three" />
+          <div className="app-phone-shell" aria-label="Interactive FileIt mobile app preview">
+            <div className="app-phone-side side-left" /><div className="app-phone-side side-right" />
+            <div className="app-phone-screen">
+              <div className="app-phone-status"><span>9:41</span><span>●●●  ▰</span></div>
+              <div className="app-phone-header"><span className="app-mini-logo"><FileCheck2 size={14} /></span><b>File<span>It</span></b><span className="app-avatar">F</span></div>
+              <div className="app-phone-greeting"><small>YOUR DIGITAL WORKSPACE</small><b>Hello, there.</b><span>What would you like to work on?</span></div>
+              <div className="app-phone-feature">
+                <div className="app-phone-feature-top"><span>{screen.eyebrow}</span><span className="app-demo-pill">DEMO</span></div>
+                <h3>{screen.title}</h3>
+                <div className="app-phone-progress"><i /></div>
+                <span className="app-phone-status-label">{screen.status}</span>
+              </div>
+              <div className="app-phone-list-title">QUICK OVERVIEW <span>VIEW ALL</span></div>
+              <div className="app-phone-rows">
+                {screen.rows.map(([label, value]) => <div className="app-phone-row" key={label}><span><i />{label}</span><b>{value}</b></div>)}
+              </div>
+              <div className="app-phone-tip"><ShieldCheck size={12} />{screen.note}</div>
+              <div className="app-phone-nav"><span className="selected"><Globe2 size={13} />Home</span><span><Files size={13} />Files</span><span><UserRound size={13} />Profile</span></div>
+            </div>
+          </div>
+          <div className="app-float-card app-float-card-top"><span><FileText size={16} /></span><div><b>Application desk</b><small>Organise your next step</small></div></div>
+          <div className="app-float-card app-float-card-bottom"><span><ScanLine size={16} /></span><div><b>Document tools</b><small>Scan · Prepare · Review</small></div></div>
+          <div className="app-device-caption">FILEIT / PRODUCT PREVIEW <i /> 0{activeScreen + 1} — 04</div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function DirectoryCard({ item }) {
+  const typeLabel = item.type === 'jobs' ? 'GOVERNMENT JOBS' : item.type === 'college' ? 'COLLEGE & EXAMS' : item.type === 'services' ? 'OFFICIAL WORK' : 'FILEIT TOOLS';
+  const Icon = item.type === 'jobs' ? BriefcaseBusiness : item.type === 'college' ? GraduationCap : item.type === 'services' ? Landmark : ScanLine;
+  const linkTarget = item.type === 'tools' ? '#app-preview' : '#quick-start';
+  return (
+    <article className={`directory-card directory-card-${item.type}`} data-catalog-card>
+      <div className="directory-card-top">
+        <span className="directory-org-mark"><Icon size={17} /></span>
+        <span className="directory-org-name">{item.organization}</span>
+        <span className="directory-demo-label">EXAMPLE</span>
+      </div>
+      <span className="directory-type-label">{typeLabel}</span>
+      <h4>{item.title}</h4>
+      <p>{item.description}</p>
+      <div className="directory-card-meta"><span><MapPin size={12} />{item.location}</span><span><ShieldCheck size={12} />Check official source</span></div>
+      <a href={linkTarget} className="directory-card-link">{item.type === 'tools' ? 'View product concept' : 'Explore assistance'} <ArrowUpRight size={14} /></a>
+    </article>
+  );
+}
+
+function DirectoryExplorer() {
+  const [query, setQuery] = useState('');
+  const [category, setCategory] = useState('all');
+  const [department, setDepartment] = useState('All');
+  const departmentRail = useRef(null);
+  const cleanQuery = query.trim().toLowerCase();
+  const filtered = directoryItems.filter((item) => {
+    const matchesCategory = category === 'all' || item.type === category;
+    const matchesDepartment = department === 'All' || item.department === department;
+    const haystack = `${item.organization} ${item.title} ${item.description} ${item.location} ${item.department} ${item.tag}`.toLowerCase();
+    return matchesCategory && matchesDepartment && (!cleanQuery || haystack.includes(cleanQuery));
+  });
+  const groupMeta = [
+    { id: 'jobs', number: '01', title: 'Government jobs', subtitle: 'Recruitment pathways and career information', icon: BriefcaseBusiness },
+    { id: 'college', number: '02', title: 'College & exams', subtitle: 'Admissions, examinations and scholarships', icon: GraduationCap },
+    { id: 'services', number: '03', title: 'Official work', subtitle: 'Documents and everyday citizen services', icon: Landmark },
+    { id: 'tools', number: '04', title: 'Career & document tools', subtitle: 'A look at the FileIt product toolkit', icon: ScanLine },
+  ];
+  const visibleGroups = groupMeta.map((group) => ({ ...group, items: filtered.filter((item) => item.type === group.id) })).filter((group) => group.items.length > 0);
+  const scrollDepartments = (direction) => {
+    if (departmentRail.current) departmentRail.current.scrollBy({ left: direction * 250, behavior: 'smooth' });
+  };
+  const clearFilters = () => { setQuery(''); setCategory('all'); setDepartment('All'); };
+
+  return (
+    <section className="directory-section" id="directory">
+      <div className="directory-shell">
+        <div className="directory-heading-row">
+          <div>
+            <span className="directory-kicker"><i /> THE FILEIT DIRECTORY / 02</span>
+            <h2>Find your next<br /><em>digital step.</em></h2>
+            <p>Explore recruitment, education, official services and practical digital tools — all from one starting point.</p>
+          </div>
+          <div className="directory-side-note"><span>01 — DISCOVER</span><b>One starting point.<br />More ways forward.</b></div>
+        </div>
+
+        <form className="directory-search" onSubmit={(event) => { event.preventDefault(); document.querySelector('.directory-results-head')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }} role="search">
+          <Search size={19} />
+          <input value={query} onChange={(event) => { setQuery(event.target.value); setDepartment('All'); }} placeholder="Search jobs, departments, colleges or services..." aria-label="Search jobs, departments, colleges or services" />
+          {query && <button className="directory-clear" type="button" onClick={() => setQuery('')}>Clear</button>}
+          <button className="directory-search-button" type="submit">Search <ArrowRight size={15} /></button>
+        </form>
+
+        <div className="directory-category-grid" aria-label="Explore by category">
+          <button className={category === 'jobs' ? 'directory-category active' : 'directory-category'} onClick={() => { setCategory(category === 'jobs' ? 'all' : 'jobs'); setDepartment('All'); }}>
+            <span className="directory-category-icon"><BriefcaseBusiness size={20} /></span><span><b>Government jobs</b><small>Recruitment · Career updates</small></span><ArrowUpRight size={16} />
+          </button>
+          <button className={category === 'college' ? 'directory-category active' : 'directory-category'} onClick={() => { setCategory(category === 'college' ? 'all' : 'college'); setDepartment('All'); }}>
+            <span className="directory-category-icon"><GraduationCap size={20} /></span><span><b>Colleges & exams</b><small>Admissions · Scholarships</small></span><ArrowUpRight size={16} />
+          </button>
+          <button className={category === 'services' ? 'directory-category active' : 'directory-category'} onClick={() => { setCategory(category === 'services' ? 'all' : 'services'); setDepartment('All'); }}>
+            <span className="directory-category-icon"><FileText size={20} /></span><span><b>Official work</b><small>Documents · Citizen services</small></span><ArrowUpRight size={16} />
+          </button>
+          <button className={category === 'tools' ? 'directory-category active' : 'directory-category'} onClick={() => { setCategory(category === 'tools' ? 'all' : 'tools'); setDepartment('All'); }}>
+            <span className="directory-category-icon"><ScanLine size={20} /></span><span><b>Resume & tools</b><small>Resume · Scan · Document tools</small></span><ArrowUpRight size={16} />
+          </button>
+        </div>
+
+        <div className="department-browser">
+          <div className="department-browser-head"><div><span className="department-eyebrow">BROWSE BY DEPARTMENT</span><h3>Explore trusted starting points.</h3></div><div className="department-arrows"><button type="button" onClick={() => scrollDepartments(-1)} aria-label="Scroll departments left"><ArrowRight className="arrow-reverse" size={15} /></button><button type="button" onClick={() => scrollDepartments(1)} aria-label="Scroll departments right"><ArrowRight size={15} /></button></div></div>
+          <div className="department-rail" ref={departmentRail}>
+            <button className={department === 'All' ? 'department-chip active' : 'department-chip'} onClick={() => setDepartment('All')}><span className="department-monogram">ALL</span><b>All areas</b></button>
+            {departments.map((name, index) => <button key={name} className={department === name ? 'department-chip active' : 'department-chip'} onClick={() => { setDepartment(department === name ? 'All' : name); setCategory('all'); }}><span className={`department-monogram monogram-${index % 5}`}>{name.split(' ').map((word) => word[0]).join('').slice(0,3)}</span><b>{name}</b></button>)}
+          </div>
+        </div>
+
+        <div className="directory-results-head">
+          <span>{filtered.length} EXAMPLE {filtered.length === 1 ? 'ENTRY' : 'ENTRIES'}</span>
+          <button type="button" onClick={clearFilters}>Reset filters <X size={13} /></button>
+        </div>
+        {visibleGroups.length ? visibleGroups.map((group) => {
+          const GroupIcon = group.icon;
+          return <section className="directory-group" key={group.id}>
+            <div className="directory-group-heading"><span className="directory-group-icon"><GroupIcon size={17} /></span><div><h3>{group.title}</h3><p>{group.subtitle}</p></div><span className="directory-group-count">{String(group.items.length).padStart(2,'0')} / 0{groupMeta.findIndex((item) => item.id === group.id) + 1}</span></div>
+            <div className="directory-card-grid">{group.items.map((item) => <DirectoryCard key={item.id} item={item} />)}</div>
+          </section>;
+        }) : <div className="directory-empty"><Search size={23} /><b>No matching examples found.</b><span>Try another keyword or reset the filters.</span><button type="button" onClick={clearFilters}>Clear filters</button></div>}
+        <div className="directory-disclaimer"><ShieldCheck size={15} /><span>These are illustrative examples, not live vacancies or confirmed open applications. Always verify dates, eligibility, fees and requirements on the relevant official website before applying.</span></div>
       </div>
     </section>
   );
@@ -624,10 +836,18 @@ function FinalCTA() {
   return (
     <section className="final-cta">
       <div className="final-cta-glow" />
-      <span className="final-cta-kicker"><Sparkles size={14} /> A BETTER WAY TO GET STARTED</span>
-      <h2>Make your next online task<br /><em>a little easier.</em></h2>
-      <p>Find local assistance for the digital work that matters to you.</p>
-      <a className="button button-primary" href="#quick-start">Explore FileIt <ArrowRight size={17} /></a>
+      <span className="final-cta-kicker"><Sparkles size={14} /> READY FOR YOUR NEXT STEP?</span>
+      <h2>Get your digital work<br /><em>in a clearer place.</em></h2>
+      <p>Explore the FileIt experience and preview a toolkit designed around applications, documents and career preparation.</p>
+      <div className="final-cta-tools">
+        <span><LockKeyhole size={13} /> Document locker</span>
+        <span><ScanLine size={13} /> Image scanner</span>
+        <span><FileText size={13} /> Resume builder</span>
+      </div>
+      <div className="final-cta-actions-row">
+        <a className="button button-primary" href="#app-preview">View app preview <ArrowRight size={17} /></a>
+        <a className="final-cta-secondary" href="#directory">Browse services <ArrowUpRight size={15} /></a>
+      </div>
       <div className="final-cta-orbit" />
     </section>
   );
@@ -716,6 +936,30 @@ function Footer() {
   );
 }
 
+
+function ScrollFrameProgress() {
+  const progressRef = useRef(null);
+  useEffect(() => {
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = maxScroll > 0 ? Math.min(1, Math.max(0, window.scrollY / maxScroll)) : 0;
+      if (progressRef.current) progressRef.current.style.transform = `scaleX(${progress})`;
+    };
+    const requestUpdate = () => { if (!frame) frame = window.requestAnimationFrame(update); };
+    window.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate, { passive: true });
+    update();
+    return () => {
+      window.removeEventListener('scroll', requestUpdate);
+      window.removeEventListener('resize', requestUpdate);
+      if (frame) window.cancelAnimationFrame(frame);
+    };
+  }, []);
+  return <div className="scroll-frame-progress" aria-hidden="true"><span ref={progressRef} /></div>;
+}
+
 function MotionSystem() {
   useEffect(() => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -755,6 +999,16 @@ function MotionSystem() {
         { opacity: 0, y: 50, rotateX: -7 },
         { opacity: 1, y: 0, rotateX: 0, duration: 0.9, stagger: 0.16, ease: 'power3.out', scrollTrigger: { trigger: '.principle-grid', start: 'top 83%', once: true } },
       );
+      gsap.fromTo('[data-catalog-card]',
+        { opacity: 0, y: 34, rotateY: 3, transformPerspective: 1100 },
+        { opacity: 1, y: 0, rotateY: 0, duration: 0.72, stagger: 0.055, ease: 'power3.out', scrollTrigger: { trigger: '.directory-results-head', start: 'top 85%', once: true } },
+      );
+      gsap.fromTo('.app-phone-shell',
+        { y: 65, rotateY: -18, rotateZ: -5 },
+        { y: -12, rotateY: -8, rotateZ: -2, ease: 'none', scrollTrigger: { trigger: '.app-preview-section', start: 'top bottom', end: 'bottom top', scrub: 1.2 } },
+      );
+      gsap.to('.app-device-stage', { y: -18, ease: 'none', scrollTrigger: { trigger: '.app-preview-section', start: 'top bottom', end: 'bottom top', scrub: 1.3 } });
+      gsap.to('.directory-heading-row h2', { y: -22, ease: 'none', scrollTrigger: { trigger: '.directory-section', start: 'top bottom', end: 'top top', scrub: 1 } });
       gsap.to('.journey-graphic', { y: -45, rotateZ: 3, ease: 'none', scrollTrigger: { trigger: '.process-section', start: 'top bottom', end: 'bottom top', scrub: 1.2 } });
       gsap.to('.quickstart-orb-one', { y: 90, x: -35, ease: 'none', scrollTrigger: { trigger: '.quickstart-section', start: 'top bottom', end: 'bottom top', scrub: 1 } });
       gsap.to('.partner-visual', { y: -22, ease: 'none', scrollTrigger: { trigger: '.partner-section', start: 'top bottom', end: 'bottom top', scrub: 1 } });
@@ -805,11 +1059,11 @@ export default function App() {
   useEffect(() => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     document.body.classList.add('intro-active');
-    leaveRef.current = window.setTimeout(() => setLoaderPhase('leaving'), reduceMotion ? 100 : 1120);
+    leaveRef.current = window.setTimeout(() => setLoaderPhase('leaving'), reduceMotion ? 80 : 760);
     removeRef.current = window.setTimeout(() => {
       setLoaderPhase('done');
       document.body.classList.remove('intro-active');
-    }, reduceMotion ? 360 : 1620);
+    }, reduceMotion ? 260 : 1160);
     return () => {
       window.clearTimeout(leaveRef.current);
       window.clearTimeout(removeRef.current);
@@ -825,11 +1079,14 @@ export default function App() {
     {loaderPhase !== 'done' && <Preloader leaving={loaderPhase === 'leaving'} onSkip={finishIntro} />}
     <div className={`site-shell ${loaderPhase === 'done' ? 'site-shell-ready' : ''}`}>
       <MotionSystem />
+      <ScrollFrameProgress />
       <Header />
       <main>
         <Hero />
         <TrustMarquee />
+        <FileItAppPreview />
         <Services />
+        <DirectoryExplorer />
         <HowItWorks />
         <WhyFileIt />
         <QuickStart />

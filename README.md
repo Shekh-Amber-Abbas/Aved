@@ -63,7 +63,7 @@ fileit-react-website/
 
 ## Where to customize
 
-- `src/App.jsx`: page content, 3D scene, service categories, FAQs and demo interactions.
+- `src/App.jsx`: page content, 3D scene, service categories, interactive app preview, directory catalogue/search/filter interactions, FAQs and demo interactions.
 - `src/styles.css`: layout, typography, colors, responsive behavior and animation styles.
 - `public/fileit-network-globe.webp`: image used in the short preloader.
 - `public/fileit-icon.svg`: browser tab icon.
@@ -71,7 +71,7 @@ fileit-react-website/
 
 ## Frontend demo vs production functionality
 
-This ZIP is a frontend deliverable. The finder and partner enquiry forms validate input and show an honest preview message, but they do not yet search a live cyber cafe directory, send partner applications or store user information. To launch FileIt as a real service, connect:
+This ZIP is a frontend deliverable. The finder and partner enquiry forms validate input and show an honest preview message. The directory search, category filters and department filters work against illustrative local sample content, but they do not yet search a live cyber cafe directory or a live job/admissions feed. The partner enquiry form does not send or store information. To launch FileIt as a real service, connect:
 
 1. User registration, login and profile management.
 2. Cyber cafe onboarding, document checks and partner approval workflows.
@@ -83,6 +83,12 @@ This ZIP is a frontend deliverable. The finder and partner enquiry forms validat
 8. Admin dashboard, moderation/audit trail, reports and support tools.
 9. Payment integration, receipts, refunds and reconciliation where applicable.
 10. Production policies: Terms of Service, Privacy Policy, grievance/contact process and clear disclaimers that application decisions belong to the relevant authority.
+
+## Content and source notes
+
+The directory cards are representative examples based on the supplied reference screenshot (government jobs, college/exam forms, official work and career/document utilities). They are intentionally marked as examples, not live openings. Do not display deadlines, vacancy counts, fees or application statuses until those values come from a verified source.
+
+The KPR reference was used for high-level interaction ideas such as a fixed canvas layer, scroll-linked motion, text/card reveals, a progress frame and a wipe-style preloader. FileIt does not reuse KPR's characters, artwork, copy or proprietary assets.
 
 ## Performance and safety notes
 
